@@ -12,7 +12,7 @@
  "windows": {
   "reviews7": 4,
   "merged7": 2,
-  "merge_hours_median_30d": 0.3
+  "merge_hours_median_30d": 0.4
  },
  "rounds": {
   "r1": 243,
@@ -32,7 +32,7 @@
  "delivery": {
   "merges_per_week_4w": 12.25,
   "ci_pass_rate_30d": 98,
-  "ci_runs_30d": 58
+  "ci_runs_30d": 50
  },
  "weeks": [
   {
