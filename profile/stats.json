@@ -11,8 +11,8 @@
  },
  "windows": {
   "reviews7": 4,
-  "merged7": 3,
-  "merge_hours_median_30d": 0.6
+  "merged7": 2,
+  "merge_hours_median_30d": 0.3
  },
  "rounds": {
   "r1": 245,
@@ -30,18 +30,11 @@
   "pct": 87
  },
  "delivery": {
-  "merges_per_week_4w": 12.25,
+  "merges_per_week_4w": 3.5,
   "ci_pass_rate_30d": 96,
-  "ci_runs_30d": 48
+  "ci_runs_30d": 45
  },
  "weeks": [
-  {
-   "week": "2026-W38",
-   "codex": 9,
-   "claude": 0,
-   "other": 0,
-   "merged": 2
-  },
   {
    "week": "2026-W39",
    "codex": 0,
@@ -118,6 +111,13 @@
    "claude": 0,
    "other": 0,
    "merged": 3
+  },
+  {
+   "week": "2026-W50",
+   "codex": 0,
+   "claude": 0,
+   "other": 0,
+   "merged": 0
   }
  ],
  "days": {
