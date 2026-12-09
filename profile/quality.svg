@@ -2,7 +2,7 @@
 <style>text{font:11px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#57606a}.t{font-size:13px;font-weight:600;fill:#24292f}.v{font-size:12px;fill:#24292f}.b{fill:#2da44e}.big{font-size:30px;font-weight:600;fill:#24292f}.card{fill:none;stroke:#d0d7de}@media (prefers-color-scheme:dark){text{fill:#8b949e}.t{fill:#e6edf3}.v{fill:#e6edf3}.b{fill:#3fb950}.big{fill:#e6edf3}.card{stroke:#30363d}}</style>
 <text class="t" x="0" y="16">Pull requests by review rounds until approval</text>
 <g data-q="r1"><text x="0" y="46">1 round</text><rect class="b" x="70" y="34" width="380.0" height="16" rx="3"/><text class="v" x="456.0" y="46">245</text></g>
-<g data-q="r2"><text x="0" y="72">2 rounds</text><rect class="b" x="70" y="60" width="85.3" height="16" rx="3"/><text class="v" x="161.3" y="72">55</text></g>
+<g data-q="r2"><text x="0" y="72">2 rounds</text><rect class="b" x="70" y="60" width="86.9" height="16" rx="3"/><text class="v" x="162.9" y="72">56</text></g>
 <g data-q="r3"><text x="0" y="98">3 rounds</text><rect class="b" x="70" y="86" width="27.9" height="16" rx="3"/><text class="v" x="103.9" y="98">18</text></g>
 <g data-q="r4"><text x="0" y="124">4 rounds</text><rect class="b" x="70" y="112" width="26.4" height="16" rx="3"/><text class="v" x="102.4" y="124">17</text></g>
 <g data-q="r5plus"><text x="0" y="150">5+ rounds</text><rect class="b" x="70" y="138" width="46.5" height="16" rx="3"/><text class="v" x="122.5" y="150">30</text></g>
