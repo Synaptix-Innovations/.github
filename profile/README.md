@@ -1,6 +1,6 @@
 <!-- synaptix-stats:start -->
 
-<img src="https://raw.githubusercontent.com/Synaptix-Innovations/.github/main/profile/banner.svg?v=305f36c9" alt="Synaptix Innovations" width="720">
+<img src="https://raw.githubusercontent.com/Synaptix-Innovations/.github/main/profile/banner.svg?v=052131c6" alt="Synaptix Innovations" width="720">
 
 We build delivery pipelines and infrastructure as code, and we bring AI into development, review and testing under the same engineering controls.
 
@@ -16,9 +16,9 @@ Clouds: **AWS** (EKS, RDS, KMS, Terraform; see the reference projects), and **Az
 ## AI adoption
 
 - **Development.** Our AI agents follow one written workflow: issue, plan, a failing test first, pull request, review, verified close. Rules and gates decide what is finished, not the agent.
-- **Review.** Pull requests go to an AI reviewer: Codex first, Claude when Codex is unavailable. 388 of 445 pull requests merged since 1 July 2026 had an AI review before merging. Across our whole history it is 414 of 585, because our earliest projects predate the review gate.
-- **Testing.** We test our own checks: 699 deliberate breakages, each of which must make a test fail, all proven in the nightly run of 13 December 2026. On the reference platform, a 13-stage nightly suite runs mutation testing, load tests (k6), dynamic security scans (OWASP ZAP, Nuclei) and an AI analysis.
-- **Shared memory across models.** One governed knowledge base feeds our AI agents. A nightly job writes the same memory snapshot for Claude, Codex, Gemini and Opencode. A registry records who owns each store and how long it is kept, and new facts become durable only after human review. When two agents change the same note, the sync stops publishing it until a person decides. Status on 13 December 2026: in sync, no open conflicts.
+- **Review.** Pull requests go to an AI reviewer: Codex first, Claude when Codex is unavailable. 390 of 447 pull requests merged since 1 July 2026 had an AI review before merging. Across our whole history it is 416 of 587, because our earliest projects predate the review gate.
+- **Testing.** We test our own checks: 699 deliberate breakages, each of which must make a test fail, all proven in the nightly run of 14 December 2026. On the reference platform, a 13-stage nightly suite runs mutation testing, load tests (k6), dynamic security scans (OWASP ZAP, Nuclei) and an AI analysis.
+- **Shared memory across models.** One governed knowledge base feeds our AI agents. A nightly job writes the same memory snapshot for Claude, Codex, Gemini and Opencode. A registry records who owns each store and how long it is kept, and new facts become durable only after human review. When two agents change the same note, the sync stops publishing it until a person decides. Status on 14 December 2026: in sync, no open conflicts.
 - **Operations.** A Discord bridge to AI command-line agents, daily project digests, and scheduled health and security checks that alert to Discord and Telegram.
 
 <sub>Monitoring, plainly: the dashboards (Prometheus, Grafana) belong to the reference platform. Our own server runs scheduled checks with alerts and has no dashboards.</sub>
@@ -45,18 +45,18 @@ Borod Bank is our own reference project, not client work: a banking app delivere
 
 ## Evidence
 
-- 980 AI code reviews across 585 merged pull requests
-- 388 of 445 pull requests merged since 1 July 2026 had an AI review first
+- 983 AI code reviews across 587 merged pull requests
+- 390 of 447 pull requests merged since 1 July 2026 had an AI review first
 
-<img src="https://raw.githubusercontent.com/Synaptix-Innovations/.github/main/profile/kpi.svg?v=3a6524e8" alt="Key figures" width="720">
+<img src="https://raw.githubusercontent.com/Synaptix-Innovations/.github/main/profile/kpi.svg?v=2b87e5df" alt="Key figures" width="720">
 
-<img src="https://raw.githubusercontent.com/Synaptix-Innovations/.github/main/profile/delivery.svg?v=f84f59ff" alt="Delivery health" width="720">
+<img src="https://raw.githubusercontent.com/Synaptix-Innovations/.github/main/profile/delivery.svg?v=7819423e" alt="Delivery health" width="720">
 
-<img src="https://raw.githubusercontent.com/Synaptix-Innovations/.github/main/profile/heatmap.svg?v=f9848fa2" alt="Reviews and merged pull requests per day" width="740">
+<img src="https://raw.githubusercontent.com/Synaptix-Innovations/.github/main/profile/heatmap.svg?v=a0546bbc" alt="Reviews and merged pull requests per day" width="740">
 
-<img src="https://raw.githubusercontent.com/Synaptix-Innovations/.github/main/profile/stats.svg?v=c5c51e45" alt="Weekly reviews and merged pull requests" width="720">
+<img src="https://raw.githubusercontent.com/Synaptix-Innovations/.github/main/profile/stats.svg?v=1bd05e1c" alt="Weekly reviews and merged pull requests" width="720">
 
-<img src="https://raw.githubusercontent.com/Synaptix-Innovations/.github/main/profile/quality.svg?v=8787efa6" alt="Pull requests by review rounds until approval" width="720">
+<img src="https://raw.githubusercontent.com/Synaptix-Innovations/.github/main/profile/quality.svg?v=22c2e7d2" alt="Pull requests by review rounds until approval" width="720">
 
 <sub>Counts only, generated daily from our own review log. They cover the repositories of this organisation and our website, private ones only as totals. Reviews are automated (Codex, with a Claude fallback).</sub>
 
