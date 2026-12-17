@@ -30,8 +30,8 @@
 <rect class="c" x="603.9" y="127.3" width="35.2" height="8.7"/>
 <rect class="l" x="603.9" y="125.2" width="35.2" height="2.2"/>
 <text x="621.5" y="122.2" text-anchor="middle">15</text>
-<rect class="c" x="658.9" y="125.9" width="35.2" height="10.1"/>
-<text x="676.5" y="122.9" text-anchor="middle">14</text>
+<rect class="c" x="658.9" y="123.0" width="35.2" height="13.0"/>
+<text x="676.5" y="120.0" text-anchor="middle">18</text>
 <rect class="o" x="634" y="19" width="9" height="9"/><text x="647" y="28">Other</text>
 <rect class="l" x="557" y="19" width="9" height="9"/><text x="570" y="28">Claude</text>
 <rect class="c" x="487" y="19" width="9" height="9"/><text x="500" y="28">Codex</text>
@@ -60,8 +60,8 @@
 <text x="566.5" y="269.2" text-anchor="middle">3</text>
 <rect class="m" x="603.9" y="267.2" width="35.2" height="8.8"/>
 <text x="621.5" y="264.2" text-anchor="middle">7</text>
-<rect class="m" x="658.9" y="264.7" width="35.2" height="11.3"/>
-<text x="676.5" y="261.7" text-anchor="middle">9</text>
+<rect class="m" x="658.9" y="262.2" width="35.2" height="13.8"/>
+<text x="676.5" y="259.2" text-anchor="middle">11</text>
 <text x="126.5" y="310" text-anchor="middle">2026 W41</text>
 <text x="236.5" y="310" text-anchor="middle">2026 W43</text>
 <text x="346.5" y="310" text-anchor="middle">2026 W45</text>
