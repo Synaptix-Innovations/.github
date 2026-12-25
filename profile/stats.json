@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "as_of": "2026-12-18T05:48:50Z",
+ "as_of": "2026-12-25T09:19:53Z",
  "totals": {
-  "reviews": 1003,
-  "codex": 897,
+  "reviews": 1005,
+  "codex": 899,
   "claude": 83,
-  "merged": 597,
+  "merged": 599,
   "median_rounds": 1.0,
   "first_round_pct": 66
  },
  "windows": {
-  "reviews7": 23,
-  "merged7": 12,
+  "reviews7": 2,
+  "merged7": 2,
   "merge_hours_median_30d": 0.4
  },
  "rounds": {
-  "r1": 254,
+  "r1": 256,
   "r2": 61,
   "r3": 19,
   "r4": 19,
@@ -25,23 +25,16 @@
  },
  "coverage": {
   "since": "2026-07-01",
-  "merged": 457,
-  "reviewed": 400,
+  "merged": 459,
+  "reviewed": 402,
   "pct": 88
  },
  "delivery": {
-  "merges_per_week_4w": 5.0,
+  "merges_per_week_4w": 5.75,
   "ci_pass_rate_30d": 96,
-  "ci_runs_30d": 50
+  "ci_runs_30d": 52
  },
  "weeks": [
-  {
-   "week": "2026-W40",
-   "codex": 122,
-   "claude": 0,
-   "other": 0,
-   "merged": 63
-  },
   {
    "week": "2026-W41",
    "codex": 35,
@@ -118,6 +111,13 @@
    "claude": 0,
    "other": 0,
    "merged": 12
+  },
+  {
+   "week": "2026-W52",
+   "codex": 2,
+   "claude": 0,
+   "other": 0,
+   "merged": 2
   }
  ],
  "days": {
@@ -258,6 +258,7 @@
   "2026-12-15": 9,
   "2026-12-16": 9,
   "2026-12-17": 6,
-  "2026-12-18": 6
+  "2026-12-18": 6,
+  "2026-12-25": 4
  }
 }
