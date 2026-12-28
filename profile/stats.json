@@ -30,18 +30,11 @@
   "pct": 88
  },
  "delivery": {
-  "merges_per_week_4w": 5.75,
+  "merges_per_week_4w": 6.0,
   "ci_pass_rate_30d": 96,
-  "ci_runs_30d": 50
+  "ci_runs_30d": 49
  },
  "weeks": [
-  {
-   "week": "2026-W41",
-   "codex": 35,
-   "claude": 4,
-   "other": 0,
-   "merged": 11
-  },
   {
    "week": "2026-W42",
    "codex": 57,
@@ -118,6 +111,13 @@
    "claude": 0,
    "other": 0,
    "merged": 2
+  },
+  {
+   "week": "2026-W53",
+   "codex": 0,
+   "claude": 0,
+   "other": 0,
+   "merged": 0
   }
  ],
  "days": {
