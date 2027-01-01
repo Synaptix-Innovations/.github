@@ -10,8 +10,8 @@
   "first_round_pct": 66
  },
  "windows": {
-  "reviews7": 2,
-  "merged7": 2,
+  "reviews7": 0,
+  "merged7": 0,
   "merge_hours_median_30d": 0.3
  },
  "rounds": {
@@ -32,7 +32,7 @@
  "delivery": {
   "merges_per_week_4w": 6.0,
   "ci_pass_rate_30d": 96,
-  "ci_runs_30d": 47
+  "ci_runs_30d": 49
  },
  "weeks": [
   {
