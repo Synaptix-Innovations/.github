@@ -32,7 +32,7 @@
  "delivery": {
   "merges_per_week_4w": 6.0,
   "ci_pass_rate_30d": 96,
-  "ci_runs_30d": 49
+  "ci_runs_30d": 50
  },
  "weeks": [
   {
